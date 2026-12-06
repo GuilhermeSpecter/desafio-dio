@@ -2,7 +2,7 @@
 
 ## Do Alerta à Decisão: Prompt para Investigar Força Bruta SSH no Amazon GuardDuty
 
-- **Autor:** [Guilherme]
+- **Autor:** Guilherme
 - **Trilha:** AWS — Cibersegurança
 - **Formato:** Exercício prático de engenharia de prompts e resposta a incidentes na nuvem
 
